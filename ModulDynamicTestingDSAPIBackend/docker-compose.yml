@@ -1,0 +1,57 @@
+# Запуск: docker compose up -d --build
+#
+# Перед первым запуском:
+#   1. Проверьте адреса сервисов в .env.
+#   2. Положите SQL-дамп базы в scripts/db/init/ (scripts/db/export_db.ps1 -ForDocker).
+#      При первом старте пустого тома postgres выполнит его автоматически.
+services:
+  DB:
+    image: postgres:15
+    container_name: DB
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-VATest}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/db/init:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "127.0.0.1:5434:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-postgres} -d $${POSTGRES_DB:-VATest}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  back-models:
+    build: .
+    container_name: back-models
+    env_file:
+      - .env
+    environment:
+      # Внутри сети compose БД доступна по имени сервиса db
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@DB:5432/${POSTGRES_DB:-VATest}
+    depends_on:
+      DB:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:5050:5050"
+    volumes:
+      - ./local_models:/app/local_models   # Модели хранятся на хосте и не теряются при пересборке
+      - ./results:/app/results             # Отчёты доступны в папке results на хосте
+      - ./logs:/app/logs
+      - ./doc:/app/doc
+    restart: unless-stopped
+
+  front:
+    build: ../module-testing-ds
+    container_name: front
+    depends_on:
+      - back-models
+    ports:
+      - "127.0.0.1:3000:80"
+    restart: unless-stopped
+
+volumes:
+  pgdata:

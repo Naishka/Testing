@@ -1,0 +1,62 @@
+.datasets-page label, .dataset-generation-options label { font-weight: 500; }
+.datasets-options {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.dataset-source-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: start;
+  gap: 20px 24px;
+}
+
+.dataset-manual, .dataset-generation-options, .object-list-import, .object-list-import fieldset {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+}
+
+.dataset-source-grid > .object-list-import {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--inset);
+}
+
+.datasets-controls, .dataset-generation-options > div:has(> fieldset) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  gap: 12px 16px;
+}
+.dataset-generation-options label:has(> .form-input, > .form-select) { display: grid; gap: 8px; }
+
+textarea.datasets-textarea { min-height: 112px; }
+textarea.datasets-code { min-height: 220px; font-family: var(--mono); }
+.datasets-page progress { width: 100%; height: 12px; }
+.datasets-page pre { max-height: 320px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.datasets-page .status-error button { margin: 8px 0 0; }
+.datasets-page .typos-table-wrap table { min-width: 760px; font-size: 14px; }
+.datasets-page td:first-child { min-width: 180px; }
+.datasets-page td details { margin-top: 4px; }
+.dataset-expected { color: var(--accent); font-weight: 600; }
+
+.upload-format-help {
+  width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+.upload-format-help summary { color: var(--accent); }
+.upload-format-help__formats { display: grid; gap: 8px; margin: 12px 0; }
+.upload-format-help__formats dt { font-weight: 600; }
+.upload-format-help__formats dd { margin: 4px 0 0; color: var(--secondary); }
+.upload-format-help__limits { margin: 8px 0 0; font-size: 13px; }
+.upload-format-help pre { margin-bottom: 8px; }
+
+@media (max-width: 1050px) {
+  .dataset-source-grid { grid-template-columns: minmax(0, 1fr); }
+}

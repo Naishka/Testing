@@ -1,0 +1,34 @@
+# --- API и сервер ---
+fastapi>=0.131.0
+uvicorn[standard]>=0.41.0
+httpx>=0.28.1
+pydantic>=2.12
+pydantic-settings>=2.13
+python-dotenv>=1.2
+
+# --- База данных (PostgreSQL) ---
+SQLAlchemy>=2.0.50
+asyncpg>=0.31.0
+greenlet>=3.0
+
+# --- Данные и отчёты ---
+pandas>=3.0
+openpyxl>=3.1.5
+
+# --- Нейросети (локальные модели) ---
+torch>=2.10
+transformers>=5.2
+
+# --- LLM / VLM: GigaChat через httpx; OpenAI для необязательного локального сервера ---
+openai>=2.0
+
+# --- Обработка естественного языка ---
+natasha>=1.6.0
+pymorphy3>=2.0
+pymorphy3-dicts-ru
+pyspellchecker>=0.9
+langdetect>=1.0.9
+setuptools>=69.0.0      # Нужен Natasha/pymorphy (pkg_resources)
+
+# --- Изображения ---
+Pillow>=12.0

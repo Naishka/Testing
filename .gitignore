@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+~$*
+/ModulDynamicTestingDSAPIBackend/db/
+/ИСТОРИЯ_ПЕРЕПИСКИ.md
+/ПЕРЕД_АРХИВАЦ*
+/PROGRESS.md

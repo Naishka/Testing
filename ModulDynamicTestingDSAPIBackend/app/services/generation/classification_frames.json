@@ -1,0 +1,282 @@
+{
+  "О1": {
+    "description": "Общее текстовое описание конкретного вида растения или животного.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "текст"
+    }
+  },
+  "О2": {
+    "description": "Получение одного конкретного свойства определённого вида растения или животного.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "PROPERTY",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "текст"
+    }
+  },
+  "О3": {
+    "description": "Изображение конкретного вида растения или животного с дополнительным признаком, например сезоном.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "FEATURE",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "изображение"
+    }
+  },
+  "О4": {
+    "description": "Изображение конкретного вида растения или животного без дополнительного признака.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "изображение"
+    }
+  },
+  "О5": {
+    "description": "Местоположение конкретного вида растения или животного около указанного места.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "гео"
+    }
+  },
+  "О6": {
+    "description": "Общий ареал или распространение конкретного вида растения или животного на карте.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "гео"
+    }
+  },
+  "О7": {
+    "description": "Список видов растений или животных по заданному свойству без привязки к месту.",
+    "slots": [
+      "OBJECT_TYPE",
+      "PROPERTY",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "текст"
+    }
+  },
+  "О8": {
+    "description": "Список видов растений или животных по заданному свойству в конкретном месте.",
+    "slots": [
+      "OBJECT_TYPE",
+      "PROPERTY",
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "текст"
+    }
+  },
+  "О9": {
+    "description": "Список видов по свойству и дополнительному признаку с изображениями.",
+    "slots": [
+      "OBJECT_TYPE",
+      "PROPERTY",
+      "FEATURE",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "изображение"
+    }
+  },
+  "О10": {
+    "description": "Все объекты флоры и фауны, вся живая природа в указанном месте.",
+    "slots": [
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "текст"
+    }
+  },
+  "О11": {
+    "description": "Все объекты флоры и фауны указанного места на карте.",
+    "slots": [
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "MODALITY": "гео"
+    }
+  },
+  "О12": {
+    "description": "Конкретно флора или конкретно фауна в указанном месте.",
+    "slots": [
+      "OBJECT_TYPE",
+      "LOCATION",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {}
+  },
+  "Г1": {
+    "description": "Текстовое описание одного конкретного географического объекта.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "достопримечательность",
+      "MODALITY": "текст"
+    }
+  },
+  "Г2": {
+    "description": "Описание конкретного географического объекта с уточняющим местоположением.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "достопримечательность",
+      "MODALITY": "текст"
+    }
+  },
+  "Г3": {
+    "description": "Местоположение одного конкретного географического объекта на карте.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "достопримечательность",
+      "MODALITY": "гео"
+    }
+  },
+  "Г4": {
+    "description": "Список географических объектов определённого типа в указанном месте.",
+    "slots": [
+      "OBJECT_TYPE",
+      "FEATURE",
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "достопримечательность",
+      "MODALITY": "текст"
+    }
+  },
+  "Г5": {
+    "description": "Географические объекты определённого типа в указанном месте на карте.",
+    "slots": [
+      "OBJECT_TYPE",
+      "FEATURE",
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "достопримечательность",
+      "MODALITY": "гео"
+    }
+  },
+  "Г6": {
+    "description": "Все географические объекты определённого типа без привязки к конкретному месту.",
+    "slots": [
+      "OBJECT_TYPE",
+      "FEATURE",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "достопримечательность",
+      "MODALITY": "текст"
+    }
+  },
+  "Г7": {
+    "description": "Интересные географические объекты или места в указанной территории.",
+    "slots": [
+      "OBJECT_TYPE",
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "достопримечательность",
+      "MODALITY": "текст"
+    }
+  },
+  "У1": {
+    "description": "Информация о конкретной услуге или сервисной теме без привязки к месту.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "PROPERTY",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "услуга",
+      "MODALITY": "текст"
+    }
+  },
+  "У2": {
+    "description": "Информация о конкретной услуге или сервисной теме применительно к определённому месту или объекту.",
+    "slots": [
+      "OBJECT_TYPE",
+      "OBJECT_NAME",
+      "PROPERTY",
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "услуга",
+      "MODALITY": "текст"
+    }
+  },
+  "У3": {
+    "description": "Список доступных услуг или возможностей в указанном месте.",
+    "slots": [
+      "OBJECT_TYPE",
+      "LOCATION",
+      "MODALITY",
+      "IS_FOLLOWUP"
+    ],
+    "fixed": {
+      "OBJECT_TYPE": "услуга",
+      "MODALITY": "текст"
+    }
+  }
+}

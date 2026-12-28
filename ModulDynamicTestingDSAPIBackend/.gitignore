@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Окружения и IDE
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Секреты: в репозитории хранится только .env.example
+.env
+
+# Тяжёлые и генерируемые данные
+local_models/
+results/
+logs/
+backups/
+*.zip
+scripts/db/init/*.sql
+
+# Временные файлы Office
+~$*

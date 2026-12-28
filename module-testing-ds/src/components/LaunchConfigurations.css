@@ -1,0 +1,12 @@
+.launch-configs {
+  margin: 12px 0 20px;
+  padding: 14px 18px;
+  background: #f4f9f7;
+  border: 1px solid #d5e4de;
+  border-radius: 12px;
+}
+.launch-configs summary { cursor: pointer; color: #105e50; font-weight: 600; }
+.launch-configs fieldset { display: grid; gap: 12px; margin: 16px 0 0; border: 0; padding: 0; min-width: 0; }
+.launch-configs label { display: grid; gap: 6px; min-width: 0; }
+.launch-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.launch-actions code { overflow-wrap: anywhere; color: #105e50; }
